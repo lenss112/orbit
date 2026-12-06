@@ -25,7 +25,7 @@
 <meta name="apple-mobile-web-app-title" content="ORBITte">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=DM+Serif+Display:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0A0F2C;--ink:#E9EBF7;--muted:#9AA1C9;--line:#2A336C;--accent:#B9C0F5;--chrome:linear-gradient(176deg,#FFFFFF 0%,#E4E9F8 34%,#8F9CCB 50%,#F4F6FC 66%,#B7C2E6 100%);color-scheme:dark;box-sizing:border-box}
 *,*::before,*::after{box-sizing:inherit}
@@ -40,7 +40,8 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
   radial-gradient(120% 70% at 50% 0%,#1B2360 0%,transparent 70%),linear-gradient(180deg,#0A0F2C 0%,#101646 55%,#1A1C52 100%)}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 main{max-width:640px;margin:0 auto;padding:28px 18px 40px;text-align:center}
-.logo{font-family:"DM Serif Display","Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(56px,16vw,88px);line-height:1;background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px rgba(120,150,255,.45));display:inline-block;padding:0 .12em;margin:0}
+.logo{margin:4px auto 0;max-width:420px;line-height:0}
+.logo img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 16px rgba(120,150,255,.45))}
 .tag{font-size:12px;letter-spacing:.32em;color:var(--muted);margin-top:6px}
 .lead{margin:14px auto 0;font-size:15px;max-width:440px}
 .poster{display:block;margin:26px auto 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.45);cursor:zoom-in;padding:0;background:none;width:100%}
@@ -64,7 +65,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 18px 30p
 </head>
 <body>
 <main>
-  <h1 class="logo">ORBITte</h1>
+  <h1 class="logo"><img src="logo.png?v=1206" alt="ORBITte" width="1000" height="361"></h1>
   <div class="tag">LIVE IDOL GROUP</div>
   <p class="lead">자체 프로듀싱 악곡파 라이브 아이돌 오르비테(ORBITte)에서 마지막 멤버를 찾습니다.</p>
 
